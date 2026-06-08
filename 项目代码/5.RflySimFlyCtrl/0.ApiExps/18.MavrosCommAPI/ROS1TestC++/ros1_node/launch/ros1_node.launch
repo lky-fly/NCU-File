@@ -1,0 +1,3 @@
+<launch>
+  <node pkg="ros1_node" name="ros1_node" type="ros1_node" output="screen" />
+</launch>

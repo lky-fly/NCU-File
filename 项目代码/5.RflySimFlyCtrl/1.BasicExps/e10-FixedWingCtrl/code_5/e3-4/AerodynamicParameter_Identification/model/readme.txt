@@ -1,0 +1,4 @@
+测试方法：
+运行SmallFixedWingUAVnoctrlHIL_SITLRun.bat
+等CopterSim显示初始化完毕
+运行AircraftMathworksController.py能自动起飞，说明模型正常

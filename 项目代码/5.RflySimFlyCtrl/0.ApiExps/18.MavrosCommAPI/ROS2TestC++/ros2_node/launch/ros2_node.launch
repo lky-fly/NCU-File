@@ -1,0 +1,3 @@
+<launch>
+  <node pkg="ros2_node" namespace="ros2_node" exec="ros2_node" output="screen" />
+</launch>
